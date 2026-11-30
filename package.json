@@ -16,7 +16,7 @@
 		"palettes": "python3 bin/make-palettes.py"
 	},
 	"devDependencies": {
-		"@wp-playground/cli": "3.1.62",
+		"@wp-playground/cli": "3.1.64",
 		"sharp": "0.35.5"
 	},
 	"overrides": {
