@@ -448,10 +448,20 @@
 				}
 			},
 			"core/table": {
+				"border": {
+					"color": "var:preset|color|brand",
+					"style": "solid",
+					"width": "1px"
+				},
+				"spacing": {
+					"padding": { "bottom": "0.75rem" }
+				},
 				"typography": {
-					"fontFamily": "var:preset|font-family|sans",
-					"fontSize": "var:preset|font-size|small"
-				}
+					"fontFamily": "var:preset|font-family|display",
+					"fontSize": "var:preset|font-size|small",
+					"fontWeight": "400"
+				},
+				"css": "box-shadow:0 6px 10px -6px color-mix(in srgb, var(--wp--preset--color--contrast) 25%, transparent);& th, td{text-align:left;vertical-align:top;}& thead th{font-weight:400;}&:not(.has-background) thead th{background-color:var(--wp--preset--color--surface);}&:not(.has-background) tbody tr:nth-child(odd){background-color:var(--wp--preset--color--base);}&:not(.has-background) tbody tr:nth-child(even){background-color:color-mix(in srgb, var(--wp--preset--color--surface) 55%, var(--wp--preset--color--base));}"
 			},
 			"core/details": {
 				"border": {
