@@ -4,6 +4,14 @@ Release notes for every version are on the [Releases page](https://github.com/fa
 generated from the merged pull requests. This file keeps the highlights. Versions follow
 [semantic versioning](https://semver.org).
 
+## [1.1.0] - 2026-12-10
+
+- Tables have a default style, so every Table block looks the same with no styling in the
+  post: a brand-colour border around the table and between cells, a surface-colour header
+  row, body rows alternating the background colour and a lighter surface tint, the display
+  font, roomier cells and a light shadow. Wide tables scroll sideways on phones. Applies in
+  the block editor too; the Stripes style and per-table colours still work.
+
 ## [1.0.0] - 2026-11-08
 
 First public release.
