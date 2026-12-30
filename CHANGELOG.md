@@ -4,7 +4,7 @@ Release notes for every version are on the [Releases page](https://github.com/fa
 generated from the merged pull requests. This file keeps the highlights. Versions follow
 [semantic versioning](https://semver.org).
 
-## [1.1.0] - 2026-12-10
+## [1.0.6] - 2026-12-30
 
 - Tables have a default style, so every Table block looks the same with no styling in the
   post: a brand-colour border around the table and between cells, a surface-colour header
