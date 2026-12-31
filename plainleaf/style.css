@@ -283,6 +283,29 @@ html {
 	color: currentColor;
 }
 
+/* ---------- Tables ----------
+ * The look lives in theme.json (styles.blocks["core/table"]). These rules only
+ * override core's cell borders, padding and 3px header line, which are more
+ * specific than the :where() that theme.json wraps block CSS in. Kept below the
+ * specificity of core's "Stripes" and per-block border color rules, so those win.
+ */
+.wp-block-table table td,
+.wp-block-table table th {
+	border-color: var(--wp--preset--color--brand);
+	padding: 0.75em 1em;
+}
+
+.wp-block-table table thead,
+.wp-block-table table tfoot {
+	border-width: 1px;
+	border-color: var(--wp--preset--color--brand);
+}
+
+/* Stripes keeps core's look: odd rows striped, even rows plain. */
+.wp-block-table.is-style-stripes tbody tr:nth-child(even) {
+	background-color: transparent;
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
 	*,
